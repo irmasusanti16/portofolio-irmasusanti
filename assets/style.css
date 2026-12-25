@@ -1,3 +1,8 @@
+
+/* =========================================
+   ROOT & RESET
+========================================= */
+
 :root {
     --blue-0: #f0f7ff;
     --blue-1: #daeeff;
@@ -28,19 +33,30 @@ body {
     overflow-x: hidden;
 }
 
-/* ── DOT GRID OVERLAY ── */
+
+/* =========================================
+   DOT GRID OVERLAY
+========================================= */
+
 body::before {
     content: '';
     position: fixed;
     inset: 0;
-    background-image: radial-gradient(rgba(26, 120, 194, 0.08) 1px, transparent 0);
+    background-image: radial-gradient(
+        rgba(26, 120, 194, 0.08) 1px,
+        transparent 0
+    );
     background-size: 24px 24px;
     pointer-events: none;
     z-index: 0;
     opacity: 0.6;
 }
 
-/* ── NAV ── */
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
 nav {
     position: fixed;
     top: 0;
@@ -103,7 +119,11 @@ nav.scrolled {
     transform: translateY(-1px);
 }
 
-/* ── HERO ── */
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
 #home {
     min-height: 100vh;
     display: flex;
@@ -121,7 +141,11 @@ nav.scrolled {
     width: 600px;
     height: 600px;
     border-radius: 50%;
-    background: radial-gradient(circle, var(--blue-2) 0%, transparent 70%);
+    background: radial-gradient(
+        circle,
+        var(--blue-2) 0%,
+        transparent 70%
+    );
     right: -100px;
     top: 50%;
     transform: translateY(-50%);
@@ -131,8 +155,15 @@ nav.scrolled {
 }
 
 @keyframes pulse {
-    0%, 100% { transform: translateY(-50%) scale(1); opacity: 0.8; }
-    50% { transform: translateY(-50%) scale(1.08); opacity: 1; }
+    0%, 100% {
+        transform: translateY(-50%) scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: translateY(-50%) scale(1.08);
+        opacity: 1;
+    }
 }
 
 .hero-content {
@@ -143,8 +174,15 @@ nav.scrolled {
 }
 
 @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .hero-tag {
@@ -172,8 +210,13 @@ nav.scrolled {
 }
 
 @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.3; }
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
 }
 
 .hero-content h1 {
@@ -251,11 +294,17 @@ nav.scrolled {
     width: 320px;
     height: 320px;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--blue-2), var(--blue-3));
+    background: linear-gradient(
+        135deg,
+        var(--blue-2),
+        var(--blue-3)
+    );
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 20px 60px rgba(26, 120, 194, 0.25), 0 0 0 20px rgba(179, 217, 247, 0.25);
+    box-shadow:
+        0 20px 60px rgba(26, 120, 194, 0.25),
+        0 0 0 20px rgba(179, 217, 247, 0.25);
     overflow: hidden;
     position: relative;
 }
@@ -274,7 +323,11 @@ nav.scrolled {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(160deg, var(--blue-1) 0%, var(--blue-2) 100%);
+    background: linear-gradient(
+        160deg,
+        var(--blue-1) 0%,
+        var(--blue-2) 100%
+    );
     border-radius: 50%;
 }
 
@@ -310,11 +363,20 @@ nav.scrolled {
 }
 
 @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
 }
 
-/* ── SECTION BASE ── */
+
+/* =========================================
+   SECTION BASE
+========================================= */
+
 section {
     position: relative;
     z-index: 1;
@@ -351,7 +413,11 @@ section {
     margin-bottom: 48px;
 }
 
-/* ── PROJECTS ── */
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
 #projects {
     background: var(--white);
 }
@@ -362,7 +428,10 @@ section {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(300px, 1fr)
+    );
     gap: 28px;
 }
 
@@ -381,9 +450,13 @@ section {
 
 .project-img-wrap {
     width: 100%;
-    height: 210px;
+    height: 180px;
     overflow: hidden;
-    background: linear-gradient(135deg, var(--blue-1), var(--blue-2));
+    background: linear-gradient(
+        135deg,
+        var(--blue-1),
+        var(--blue-2)
+    );
     position: relative;
 }
 
@@ -411,12 +484,12 @@ section {
 }
 
 .project-info {
-    padding: 26px;
+    padding: 24px;
 }
 
 .project-info h3 {
     font-family: 'DM Serif Display', serif;
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     margin-bottom: 8px;
     color: var(--text);
 }
@@ -425,14 +498,13 @@ section {
     font-size: 0.9rem;
     color: var(--text-muted);
     line-height: 1.6;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .project-tags {
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
-    margin-bottom: 20px;
 }
 
 .tag {
@@ -444,35 +516,20 @@ section {
     font-weight: 600;
 }
 
-.btn-demo {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 22px;
-    background: var(--blue-5);
-    color: var(--white);
-    text-decoration: none;
-    border-radius: 50px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    transition: 0.25s;
-}
 
-.btn-demo:hover {
-    background: var(--blue-dark);
-    transform: translateX(4px);
-}
+/* =========================================
+   ABOUT SECTION
+========================================= */
 
-.btn-demo::after {
-    content: '→';
-}
-
-/* ── ABOUT ── */
 #about {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 72px;
     align-items: center;
+}
+
+.about-text-block {
+    min-width: 0;
 }
 
 .about-text-block p {
@@ -507,67 +564,147 @@ section {
     letter-spacing: 0.05em;
 }
 
+
+/* =========================================
+   POLAROID CONTAINER - FIXED
+========================================= */
+
 .polaroid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+    min-width: 0;
+    align-items: start;
 }
 
 .polaroid {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 10px 18px;
     background: var(--white);
-    padding: 12px 12px 24px;
+    border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.09);
-    border-radius: 6px;
-    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+/* Foto pertama memenuhi dua kolom */
 
 .polaroid:first-child {
     grid-column: span 2;
     transform: rotate(-1deg);
 }
 
+/* Foto kedua */
+
 .polaroid:nth-child(2) {
     transform: rotate(1.5deg);
 }
+
+/* Foto ketiga */
 
 .polaroid:nth-child(3) {
     transform: rotate(-1deg);
 }
 
-.polaroid:hover {
-    transform: rotate(0deg) scale(1.03);
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
-}
+
+/* =========================================
+   POLAROID IMAGE FRAME
+========================================= */
 
 .polaroid-thumb {
+    display: block;
     width: 100%;
-    height: 135px;
-    border-radius: 4px;
+    height: 170px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 6px;
+    background: var(--blue-1);
+}
+
+/* Ukuran khusus foto pertama */
+
+.polaroid:first-child .polaroid-thumb {
+    height: 220px;
+}
+
+/* Mengunci ukuran gambar agar tidak membesar */
+
+.polaroid-container .polaroid-thumb img.polaroid-img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: static;
+    border-radius: 0;
+}
+
+/* Fallback jika foto tidak ditemukan */
+
+.polaroid-fallback {
     display: flex;
+    width: 100%;
+    height: 100%;
     align-items: center;
     justify-content: center;
     font-size: 2.5rem;
 }
 
-.polaroid:first-child .polaroid-thumb {
-    height: 170px;
-    font-size: 3rem;
+/* Warna background tiap foto */
+
+.polaroid-thumb--lab {
+    background: linear-gradient(
+        135deg,
+        var(--blue-1),
+        var(--blue-2)
+    );
 }
 
-.polaroid-thumb--lab { background: linear-gradient(135deg, var(--blue-1), var(--blue-2)); }
-.polaroid-thumb--seminar { background: linear-gradient(135deg, var(--blue-2), var(--blue-3)); }
-.polaroid-thumb--team { background: linear-gradient(135deg, var(--blue-1), var(--blue-3)); }
+.polaroid-thumb--seminar {
+    background: linear-gradient(
+        135deg,
+        var(--blue-2),
+        var(--blue-3)
+    );
+}
+
+.polaroid-thumb--team {
+    background: linear-gradient(
+        135deg,
+        var(--blue-1),
+        var(--blue-3)
+    );
+}
+
+/* Caption foto */
 
 .polaroid p {
     text-align: center;
     font-family: 'DM Serif Display', serif;
     font-style: italic;
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     color: var(--text-muted);
     margin-top: 10px;
 }
 
-/* ── SKILLS ── */
+/* Hover effect */
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.02);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
+}
+
+
+/* =========================================
+   SKILLS SECTION
+========================================= */
+
 #skills {
     background: var(--white);
 }
@@ -627,7 +764,11 @@ section {
 
 .skill-bar-fill {
     height: 100%;
-    background: linear-gradient(90deg, var(--blue-4), var(--blue-5));
+    background: linear-gradient(
+        90deg,
+        var(--blue-4),
+        var(--blue-5)
+    );
     border-radius: 50px;
     transition: width 1s ease;
 }
@@ -658,6 +799,11 @@ section {
     background: var(--blue-4);
     flex-shrink: 0;
 }
+
+
+/* =========================================
+   SOFTWARE SECTION
+========================================= */
 
 .software-section {
     text-align: center;
@@ -710,7 +856,11 @@ section {
     font-weight: 500;
 }
 
-/* ── CERTIFICATIONS ── */
+
+/* =========================================
+   CERTIFICATIONS SECTION
+========================================= */
+
 .cert-section {
     background: var(--blue-0);
 }
@@ -730,9 +880,12 @@ section {
 .cert-card {
     background: var(--white);
     border-radius: 16px;
-    overflow: hidden;
+    padding: 24px;
     border: 2px solid var(--blue-1);
-    width: 280px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
     transition: 0.3s;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
 }
@@ -743,34 +896,42 @@ section {
     box-shadow: 0 16px 40px rgba(26, 120, 194, 0.15);
 }
 
-.cert-placeholder {
-    width: 100%;
-    height: 170px;
-    background: linear-gradient(135deg, var(--blue-1), var(--blue-2));
+.cert-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--blue-1);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 3rem;
-}
-
-.cert-card-body {
-    padding: 18px;
+    font-size: 1.6rem;
+    flex-shrink: 0;
 }
 
 .cert-card-body strong {
     color: var(--text);
     display: block;
     margin-bottom: 4px;
+    font-size: 0.98rem;
 }
 
 .cert-card-body p {
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     color: var(--text-muted);
+    line-height: 1.45;
 }
 
-/* ── CONTACT ── */
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
 #contact {
-    background: linear-gradient(135deg, var(--blue-5) 0%, var(--blue-dark) 100%);
+    background: linear-gradient(
+        135deg,
+        var(--blue-5) 0%,
+        var(--blue-dark) 100%
+    );
     color: var(--white);
     text-align: center;
     padding: 96px 6%;
@@ -824,7 +985,11 @@ section {
     font-size: 1.3rem;
 }
 
-/* ── FOOTER ── */
+
+/* =========================================
+   FOOTER
+========================================= */
+
 footer {
     background: var(--blue-dark);
     color: rgba(255, 255, 255, 0.6);
@@ -833,7 +998,11 @@ footer {
     font-size: 0.82rem;
 }
 
-/* ── SCROLL REVEAL (AMAN, TIDAK PERNAH NYANGKUT KOSONG) ── */
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
 .reveal {
     opacity: 1;
     transform: translateY(0);
@@ -850,8 +1019,13 @@ footer {
     transform: translateY(0);
 }
 
-/* ── RESPONSIVE ── */
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
 @media (max-width: 900px) {
+
     .hero-image {
         display: none;
     }
@@ -866,12 +1040,23 @@ footer {
         gap: 44px;
     }
 
+    .polaroid-container {
+        max-width: 520px;
+    }
+
     .skills-layout {
         grid-template-columns: 1fr;
     }
+
 }
 
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
 @media (max-width: 600px) {
+
     .nav-links {
         gap: 14px;
     }
@@ -887,4 +1072,29 @@ footer {
     .stat-row {
         gap: 20px;
     }
+
+    .polaroid-container {
+        gap: 12px;
+    }
+
+    .polaroid {
+        padding: 8px 8px 14px;
+    }
+
+    .polaroid:first-child .polaroid-thumb {
+        height: 180px;
+    }
+
+    .polaroid-thumb {
+        height: 140px;
+    }
+
+    .polaroid p {
+        font-size: 0.8rem;
+    }
+
+    .section-padding {
+        padding: 72px 6%;
+    }
+
 }
